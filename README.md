@@ -1,53 +1,113 @@
-# EcoCast Renewable Energy Analytics Dashboard
+# EcoCast Renewable Energy Dashboard
 
 ## Overview
 
-EcoCast is an end-to-end data engineering and analytics solution that extracts weather forecast data from the Open-Meteo API, transforms and validates the data through a Python ETL pipeline, stores the results in PostgreSQL, and presents actionable renewable energy insights through an interactive Dash dashboard.
+EcoCast is an end-to-end renewable energy analytics platform that collects weather forecast data from the Open-Meteo API, processes it through a Python ETL pipeline, stores the data in Supabase (PostgreSQL), and visualizes insights through an interactive Dash dashboard.
 
-## Key Features
+The project demonstrates modern data engineering and analytics practices, including API integration, automated ETL workflows, cloud database management, and business intelligence dashboard development.
 
-* Automated ETL pipeline
-* PostgreSQL database integration
-* Interactive Dash analytics application
-* Real-time weather and renewable energy insights
-* Dynamic filtering by city
-* KPI summary cards
-* Renewable energy recommendation engine
+---
 
-## Business Insights
+## Project Architecture
 
-The dashboard helps decision-makers identify locations with the strongest renewable energy potential by analyzing:
+Open-Meteo API → Python ETL Pipeline → Supabase PostgreSQL → Dash Dashboard
 
-* Temperature trends
-* Wind speed forecasts
-* Cloud cover patterns
-* Solar energy potential
-* Wind energy potential
-* Renewable readiness scores
+---
 
-Users can compare multiple cities and evaluate renewable energy opportunities using interactive visualizations.
+## Features
 
-## Technology Stack
+* Real-time weather forecast ingestion
+* Automated ETL pipeline using Python
+* Cloud-based PostgreSQL storage with Supabase
+* Interactive Dash visualizations
+* Historical and forecast trend analysis
+* Renewable energy planning insights
+
+---
+
+## Tech Stack
+
+### Data Engineering
 
 * Python
-* PostgreSQL
-* SQLAlchemy
 * Pandas
+* Requests
+* SQLAlchemy
+
+### Database
+
+* Supabase
+* PostgreSQL
+
+### Visualization
+
 * Dash
 * Plotly
-* Open-Meteo API
 
-## Running the Application
+### Version Control
 
-1. Start PostgreSQL
-2. Run the ETL pipeline
+* Git
+* GitHub
 
-python ecocast_etl.py
+---
 
-3. Launch the dashboard
+## Dashboard and Forecast Preview
 
-python app.py
+![Dashboard Overview](screenshots/dashboard-overview.png)
+![Forecast Analytics](screenshots/renewable-energy-forecast.png)
 
-4. Open
+---
+## Key Skills Demonstrated
 
-http://127.0.0.1:8050
+- ETL Pipeline Development
+- API Integration
+- PostgreSQL Database Design
+- Cloud Data Storage (Supabase)
+- Dashboard Development
+- Data Visualization
+- Python Programming
+- Git Version Control
+
+## Project Structure
+
+```text
+ecocast-renewable-energy-dashboard/
+│
+├── data/
+├── notebooks/
+├── dashboard/
+├── screenshots/
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/ogunsolaolalekanoo-dev/ecocast-renewable-energy-dashboard.git
+cd ecocast-renewable-energy-dashboard
+
+pip install -r requirements.txt
+```
+
+---
+
+## Business Value
+
+EcoCast enables data-driven decision-making for renewable energy planning by combining weather forecasting data with analytical dashboards. The platform can support energy forecasting, resource allocation, and sustainability initiatives.
+
+---
+
+## Future Enhancements
+
+* Automated scheduling with Airflow
+* Machine learning forecasting models
+* Docker deployment
+* Cloud hosting
+* Real-time alerting system
+
+---
+
